@@ -13,7 +13,7 @@ Nmap is pre-installed on all core versions of Kali Linux. You can immediately ve
                                                             nmap --version
 
 <p align="center">
-  <img src="nver.png">
+  <img src="screenshots/nver.png">
 </p>
 
 **3\. Open the general help directory to view foundational scan flags**
@@ -21,7 +21,7 @@ Nmap is pre-installed on all core versions of Kali Linux. You can immediately ve
                                                               nmap --help
 
 <p align="center">
-  <img src="nhelp.png">
+  <img src="screenshots/nhelp.png">
 </p>
 
 ## Step 2: Foundational Scan Syntax
@@ -40,7 +40,7 @@ legally provided by the developer: scanme.nmap.org.
                                                          sudo nmap -sS scanme.nmap.org
 
 <p align="center">
-  <img src="nmap_org_scan.png">
+  <img src="screenshots/nmap_org_scan.png">
 </p>
 
 Analyzing the Output
@@ -63,7 +63,7 @@ automated run
 
                                                        sudo nmap -A scanme.nmap.org
 <p align="center">
-  <img src="-A.png">
+  <img src="screenshots/-A.png">
 </p>
 
 
@@ -73,9 +73,7 @@ By default, Nmap only evaluates the top 1,000 standard ports. To force an evalua
 banners, run
 
                                                           sudo nmap -p- -sV scanme.nmap.org
-<p align="center">
-  <img src="YOUR_IMAGE_URL">
-</p>
+
                                                   
 **3\. Using the Nmap Scripting Engine (NSE)**
 
